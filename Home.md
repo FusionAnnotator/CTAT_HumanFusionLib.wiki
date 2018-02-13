@@ -20,9 +20,7 @@ and fusion pairs that may not be relevant to cancer, and potential false positiv
 
 *  indication of similar sequences between fusion pairs via BLAST searches.
 
-*  fusions identified in normal tissues from GTEx, provided by [Nicolas Stransky](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175590/).
-
-* additional recurrent fusions found in GTEx as mined using STAR-Fusion and FusionInspector (not published)
+* fusions found recurrently in GTEx as mined using STAR-Fusion and FusionInspector (not published)
 
 
 ** Contributions and pointers to additional resources to include are welcomed! **
