@@ -9,7 +9,7 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 ## Fusions relevant to cancer biology
 
 
-| **label** | **Source Info** |
+| **Label** | **Source Info** |
 |:----------|:----------------|
 | **Mitelman** | Known fusions from the [Mitelman database](http://cgap.nci.nih.gov/Chromosomes/Mitelman) |
 | **chimerdb_omim**, **chimerdb_pubmed**| Fusions in OMIM and identified in Pubmed, as catalogued by [ChimerDB2](http://biome.ewha.ac.kr:8080/FusionGene/) |
@@ -17,22 +17,26 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 | **YOSHIHARA_TCGA** | Fusion genes identified in cancer cell lines in The Cancer Genome Atlas based on [previously published work by Yoshihara et al.](http://www.ncbi.nlm.nih.gov/pubmed/25500544) |
 | **Klijn_CellLines** | Fusions reported in Klijn et al. study of cancer cell lines <http://www.ncbi.nlm.nih.gov/pubmed/25485619> |
 
-## Individual gene attributes of cancer relevance
+## Individual genes of cancer relevance, which may show up in fusions
 
-| **label** | **Source Info** |
+| **Label** | **Source Info** |
+|:----------|:----------------|
 | **Oncogene** | The oncogene label is applied to individual genes that are found in the list of oncogenes provided at <http://www.bushmanlab.org/links/genelists> |
 | **ArcherDX_panel** | Gene is included in the [Archer® FusionPlex® Solid Tumor Kit](http://archerdx.com/fusionplex-assays/solid-tumor) |
 | **FoundationOne_panel** | Gene's included on [Foundation Medicine's cancer gene listing](https://assets.contentful.com/vhribv12lmne/4ZHUEfEiI8iOCk2Q6saGcU/fa4da2bdacb4719d183b4e6b1066b2c4/FoundationOne_CDx_Technical_Specifications.pdf). |
-OncocartaV1_panel
-OncomapV4_panel
+| **OncocartaV1_panel** | Genes on the [OncoCarta v1 Panel](http://agenabio.com/wp-content/uploads/2016/03/51-20010R3.0-OncoCarta-Panel-v1.0-Flyer_HIGH-WEB.pdf)|
+| **OncomapV4_panel** | Genes on the [OncoMap v4 Panel](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3377730/table/pone-0038892-t001/) as described in [PLoS One. 2012; 7(6): e38892.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3377730/)|
 
 ## Red Herrings: Fusion pairs that may not be relevant to cancer, and potential false positives.
 
-| **label** | **Source Info** |
+| **Label** | **Source Info** |
 |:----------|:----------------|
 | **GTEx**  | Fusions found recurrently in GTEx as mined using STAR-Fusion and FusionInspector (not published) |
 | **DGD_PARALOGS** | Duplicated genes as per the [Duplicated Genes Database](http://dgd.genouest.org/browse) |
 | **HGNC_GENEFAM** | HGNC gene family membership as per <ftp://ftp.ebi.ac.uk/pub/databases/genenames/genefam_list.txt.gz> |
+
+
+Other fusion-related resources, including some that overlap with the above are provided by Daniel Nicorici as part of FusionCatcher and described [here](https://github.com/ndaniel/fusioncatcher/blob/master/doc/manual.md).
 
 
 ** Contributions and pointers to additional resources to include are welcomed! **
