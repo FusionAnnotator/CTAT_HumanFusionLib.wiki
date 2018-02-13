@@ -11,11 +11,20 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 
 | **label** | **Source Info** |
 |:----------|:----------------|
-| **YOSHIHARA_TCGA** | Fusion genes identified in cancer cell lines in The Cancer Genome Atlas based on [previously published work by Yoshihara et al.](http://www.ncbi.nlm.nih.gov/pubmed/25500544) |
 | **Mitelman** | Known fusions from the [Mitelman database](http://cgap.nci.nih.gov/Chromosomes/Mitelman) |
 | **chimerdb_omim**, **chimerdb_pubmed**| Fusions in OMIM and identified in Pubmed, as catalogued by [ChimerDB2](http://biome.ewha.ac.kr:8080/FusionGene/) |
 | **Cosmic** | Fusions listed in [Cosmic](http://cancer.sanger.ac.uk/cosmic/fusion) |
+| **YOSHIHARA_TCGA** | Fusion genes identified in cancer cell lines in The Cancer Genome Atlas based on [previously published work by Yoshihara et al.](http://www.ncbi.nlm.nih.gov/pubmed/25500544) |
+| **Klijn_CellLines** | Fusions reported in Klijn et al. study of cancer cell lines <http://www.ncbi.nlm.nih.gov/pubmed/25485619> |
+
+## Individual gene attributes of cancer relevance
+
+| **label** | **Source Info** |
 | **Oncogene** | The oncogene label is applied to individual genes that are found in the list of oncogenes provided at <http://www.bushmanlab.org/links/genelists> |
+| **ArcherDX_panel** | Gene is included in the [Archer® FusionPlex® Solid Tumor Kit](http://archerdx.com/fusionplex-assays/solid-tumor) |
+| **FoundationOne_panel** | Gene's included on [Foundation Medicine's cancer gene listing](https://assets.contentful.com/vhribv12lmne/4ZHUEfEiI8iOCk2Q6saGcU/fa4da2bdacb4719d183b4e6b1066b2c4/FoundationOne_CDx_Technical_Specifications.pdf). |
+OncocartaV1_panel
+OncomapV4_panel
 
 ## Red Herrings: Fusion pairs that may not be relevant to cancer, and potential false positives.
 
