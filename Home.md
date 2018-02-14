@@ -13,6 +13,9 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 |:----------|:----------------|
 | **Mitelman** | Known fusions from the [Mitelman database](http://cgap.nci.nih.gov/Chromosomes/Mitelman) |
 | **chimerdb_omim**, **chimerdb_pubmed**| Fusions in OMIM and identified in Pubmed, as catalogued by [ChimerDB2](http://biome.ewha.ac.kr:8080/FusionGene/) |
+| **ChimerKB** | represents a knowledgbase of fusion genes with manual curation that were compiled from public resources of fusion genes with experimental evidences, derived from <http://ercsb.ewha.ac.kr/fusiongene>|
+| **ChimerPub** |  includes fusion genes obtained from text mining of PubMed abstracts, derived from <http://ercsb.ewha.ac.kr/fusiongene>|
+| **ChimerSeq** | fusion candidates from TCGA as per FusionScan and TopHat-Fusion, derived from <http://ercsb.ewha.ac.kr/fusiongene>|
 | **Cosmic** | Fusions listed in [Cosmic](http://cancer.sanger.ac.uk/cosmic/fusion) |
 | **YOSHIHARA_TCGA** | Fusion genes identified in cancer cell lines in The Cancer Genome Atlas based on [previously published work by Yoshihara et al.](http://www.ncbi.nlm.nih.gov/pubmed/25500544) |
 | **Klijn_CellLines** | Fusions reported in Klijn et al. study of cancer cell lines <http://www.ncbi.nlm.nih.gov/pubmed/25485619> |
