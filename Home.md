@@ -35,9 +35,11 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 | **GTEx**  | Fusions found recurrently in GTEx as mined using STAR-Fusion and FusionInspector (not published) |
 | **DGD_PARALOGS** | Duplicated genes as per the [Duplicated Genes Database](http://dgd.genouest.org/browse) |
 | **HGNC_GENEFAM** | HGNC gene family membership as per <ftp://ftp.ebi.ac.uk/pub/databases/genenames/genefam_list.txt.gz> |
+| **Greger_Normal** | Fusion transcripts (mostly from tandem genes) detected based on analysis of RNA-Seq from 1000 genomes project samples. List derived from [Greger et al. PLOS One, 2014](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0104567) |
+| **ConjoinG** | Fused transcripts derived from the [Conjoined Gene Database](https://metasystems.riken.jp/conjoing/index)|
 
 
-Other fusion-related resources, including some that overlap with the above are provided by Daniel Nicorici as part of FusionCatcher and described [here](https://github.com/ndaniel/fusioncatcher/blob/master/doc/manual.md).
+>Other fusion-related resources, including some that overlap with the above are provided by Daniel Nicorici as part of FusionCatcher and described [here](https://github.com/ndaniel/fusioncatcher/blob/master/doc/manual.md).
 
 
 ** Contributions and pointers to additional resources to include are welcomed! **
