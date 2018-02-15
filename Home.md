@@ -40,8 +40,8 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 | **DGD_PARALOGS** | Duplicated genes as per the [Duplicated Genes Database](http://dgd.genouest.org/browse) |
 | **HGNC_GENEFAM** | HGNC gene family membership as per <ftp://ftp.ebi.ac.uk/pub/databases/genenames/genefam_list.txt.gz> |
 | **Greger_Normal** | Fusion transcripts (mostly from tandem genes) detected based on analysis of RNA-Seq from 1000 genomes project samples. List derived from [Greger et al. PLOS One, 2014](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0104567) |
+| **Babiceanu_Normal** | Recurrent chimeric fusion RNAs in non-cancer tissues and cells as per [Babiceanu et al. NAR, 2016](https://academic.oup.com/nar/article/44/6/2859/2499453#supplementary-data)| 
 | **ConjoinG** | Fused transcripts derived from the [Conjoined Gene Database](https://metasystems.riken.jp/conjoing/index)|
-
 
 >Other fusion-related resources, including most that overlap with the above are provided by Daniel Nicorici as part of FusionCatcher and described [here](https://github.com/ndaniel/fusioncatcher/blob/master/doc/manual.md).
 
