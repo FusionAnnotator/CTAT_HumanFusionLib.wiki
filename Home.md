@@ -43,7 +43,7 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 | **ConjoinG** | Fused transcripts derived from the [Conjoined Gene Database](https://metasystems.riken.jp/conjoing/index)|
 
 
->Other fusion-related resources, including some that overlap with the above are provided by Daniel Nicorici as part of FusionCatcher and described [here](https://github.com/ndaniel/fusioncatcher/blob/master/doc/manual.md).
+>Other fusion-related resources, including most that overlap with the above are provided by Daniel Nicorici as part of FusionCatcher and described [here](https://github.com/ndaniel/fusioncatcher/blob/master/doc/manual.md).
 
 
 ** Contributions and pointers to additional resources to include are welcomed! **
