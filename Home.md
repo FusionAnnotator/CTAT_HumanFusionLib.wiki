@@ -20,6 +20,9 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 | **YOSHIHARA_TCGA** | Fusion genes identified in cancer cell lines in The Cancer Genome Atlas based on [previously published work by Yoshihara et al.](http://www.ncbi.nlm.nih.gov/pubmed/25500544) |
 | **Klijn_CellLines** | Fusions reported in Klijn et al. study of cancer cell lines <http://www.ncbi.nlm.nih.gov/pubmed/25485619> |
 | **Larsson_TCGA** | Recurrent fusions supported by genomic and transcriptomic data across cancer types, as per <http://www.pnas.org/content/113/48/13768#T1> |
+| **CCLE** | Fusions identified in cancer cell lines as part of the [CCLE project](https://portals.broadinstitute.org/ccle)|
+| **HaasMedCancer** | Cancer-relevant fusions reported in the literature, as a supplement to other resources (ie. ChimerPub) and populated by yours truly (B. Haas) |
+| **FA_CancerSupp** | Supplemental list of fusions predicted across thousands of various cancer samples (unpublished) |
 
 ## Individual genes of cancer relevance, which may show up in fusions
 
