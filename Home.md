@@ -46,7 +46,7 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 | **Babiceanu_Normal** | Recurrent chimeric fusion RNAs in non-cancer tissues and cells as per [Babiceanu et al. NAR, 2016](https://academic.oup.com/nar/article/44/6/2859/2499453#supplementary-data)| 
 | **ConjoinG** | Fused transcripts derived from the [Conjoined Gene Database](https://metasystems.riken.jp/conjoing/index)|
 
->Other fusion-related resources, including most that overlap with the above are provided by Daniel Nicorici as part of FusionCatcher and described [here](https://github.com/ndaniel/fusioncatcher/blob/master/doc/manual.md).
+>Other fusion-related resources, including many that overlap with the above are provided by Daniel Nicorici as part of FusionCatcher and described [here](https://github.com/ndaniel/fusioncatcher/blob/master/doc/manual.md).
 
 
 ** Contributions and pointers to additional resources to include are welcomed! **
