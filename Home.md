@@ -43,7 +43,7 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 
 | **Label** | **Source Info** |
 |:----------|:----------------|
-| **GTEx**  | Fusions found recurrently in GTEx as mined using STAR-Fusion and FusionInspector (not published) |
+| **GTEx_recurrent_StarF2019**  | Fusions found recurrently in GTEx as mined using STAR-Fusion v1.5.0 |
 | **BodyMap** | Fusions found by STAR-Fusion as applied to the [Illumina Human Body Map reference data](/home/unix/bhaas/GITHUB/CTAT_FUSIONS/CTAT_HumanFusionLib/fusion_lib_data)|
 | **DGD_PARALOGS** | Duplicated genes as per the [Duplicated Genes Database](http://dgd.genouest.org/browse) |
 | **HGNC_GENEFAM** | HGNC gene family membership as per <ftp://ftp.ebi.ac.uk/pub/databases/genenames/genefam_list.txt.gz> |
