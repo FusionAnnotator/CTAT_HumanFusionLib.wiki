@@ -24,6 +24,8 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 | **HaasMedCancer** | Cancer-relevant fusions reported in the literature, as a last-ditch supplement to other resources (ie. ChimerPub) and populated by yours truly (B. Haas) |
 | **GUO2018CR_TCGA** | Fusions identified in TCGA data sets as reported in [Driver Fusions and Their Implications in the Development and Treatment of Human Cancers. Cell Rep. 2018 Apr 3;23(1):227-238.e3. ](https://www.cell.com/cell-reports/fulltext/S2211-1247(18)30395-4)|
 | **TumorFusionsNAR2018** | Tumor fusions reported in [TumorFusions: an integrative resource for cancer-associated transcript fusions. Nucleic Acids Res. 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753333/)|
+| **TCGA_StarF2019** | Fusions found by STAR-Fusion (v1.5.0) across corresponding TCGA data sets |
+
 
 ## Individual genes of cancer relevance, which may show up in fusions
 
@@ -34,6 +36,7 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 | **FoundationOne_panel** | Gene's included on [Foundation Medicine's cancer gene listing](https://assets.contentful.com/vhribv12lmne/4ZHUEfEiI8iOCk2Q6saGcU/fa4da2bdacb4719d183b4e6b1066b2c4/FoundationOne_CDx_Technical_Specifications.pdf). |
 | **OncocartaV1_panel** | Genes on the [OncoCarta v1 Panel](http://agenabio.com/wp-content/uploads/2016/03/51-20010R3.0-OncoCarta-Panel-v1.0-Flyer_HIGH-WEB.pdf)|
 | **OncomapV4_panel** | Genes on the [OncoMap v4 Panel](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3377730/table/pone-0038892-t001/) as described in [PLoS One. 2012; 7(6): e38892.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3377730/)|
+
 
 ## Red Herrings: Fusion pairs that may not be relevant to cancer, and potential false positives.
 
