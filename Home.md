@@ -25,6 +25,7 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 | **GUO2018CR_TCGA** | Fusions identified in TCGA data sets as reported in [Driver Fusions and Their Implications in the Development and Treatment of Human Cancers. Cell Rep. 2018 Apr 3;23(1):227-238.e3. ](https://www.cell.com/cell-reports/fulltext/S2211-1247(18)30395-4)|
 | **TumorFusionsNAR2018** | Tumor fusions reported in [TumorFusions: an integrative resource for cancer-associated transcript fusions. Nucleic Acids Res. 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753333/)|
 | **TCGA_StarF2019** | Fusions found by STAR-Fusion (v1.5.0) across corresponding TCGA data sets |
+| **CCLE_StarF2019** | Fusions identified in the Cancer Cell Line Encyclopedia RNA-seq data sets |
 
 
 ## Individual genes of cancer relevance, which may show up in fusions
