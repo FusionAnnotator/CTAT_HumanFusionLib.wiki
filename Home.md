@@ -23,6 +23,7 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 | **CCLE** | Fusions identified in cancer cell lines as part of the [CCLE project](https://portals.broadinstitute.org/ccle)|
 | **HaasMedCancer** | Cancer-relevant fusions reported in the literature, as a last-ditch supplement to other resources (ie. ChimerPub) and populated by yours truly (B. Haas) |
 | **GUO2018CR_TCGA** | Fusions identified in TCGA data sets as reported in [Driver Fusions and Their Implications in the Development and Treatment of Human Cancers. Cell Rep. 2018 Apr 3;23(1):227-238.e3. ](https://www.cell.com/cell-reports/fulltext/S2211-1247(18)30395-4)|
+| **TumorFusionsNAR2018** | Tumor fusions reported in [TumorFusions: an integrative resource for cancer-associated transcript fusions. Nucleic Acids Res. 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753333/)|
 
 ## Individual genes of cancer relevance, which may show up in fusions
 
