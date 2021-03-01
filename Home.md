@@ -26,6 +26,7 @@ CTAT_HumanFusionLib currently integrates the following resources to help with id
 | **TumorFusionsNAR2018** | Tumor fusions reported in [TumorFusions: an integrative resource for cancer-associated transcript fusions. Nucleic Acids Res. 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753333/)|
 | **TCGA_StarF2019** | Fusions found by STAR-Fusion (v1.5.0) across corresponding TCGA data sets |
 | **CCLE_StarF2019** | Fusions identified in the Cancer Cell Line Encyclopedia RNA-seq data sets |
+| **DEEPEST2019** | Fusions called by DEEPEST-Fusion, described in Supplementary table 1 from: https://www.pnas.org/content/116/31/15524 |
 
 
 ## Individual genes of cancer relevance, which may show up in fusions
